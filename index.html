@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCP Data Practitioner Exam Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app" class="app-container">
+        <!-- Landing Screen -->
+        <section id="landing-screen" class="screen active">
+            <div class="content">
+                <div class="header">
+                    <img src="https://www.gstatic.com/images/branding/product/2x/google_cloud_64dp.png" alt="GCP Logo" class="logo">
+                    <h1>GCP Data Practitioner Exam Simulator</h1>
+                    <p class="subtitle">Ace your certification with our premium practice environment</p>
+                </div>
+                
+                <div class="mode-selection">
+                    <h3>Select Exam Mode</h3>
+                    <div class="card-grid">
+                        <button class="mode-card" data-mode="random">
+                            <div class="card-icon">🎲</div>
+                            <div class="card-info">
+                                <h4>Random 50</h4>
+                                <p>Attempt 50 randomly selected questions from the bank.</p>
+                            </div>
+                        </button>
+                        
+                        <div class="range-selector">
+                            <div class="range-card-header">
+                                <div class="card-icon">📋</div>
+                                <div class="card-info">
+                                    <h4>Set of 50</h4>
+                                    <p>Select a specific range of 50 questions.</p>
+                                </div>
+                            </div>
+                            <div id="range-buttons" class="range-grid">
+                                <!-- Dinamically populated -->
+                            </div>
+                        </div>
+
+                        <!-- Custom Range Selector -->
+                        <div class="mode-card custom-range-card">
+                            <div class="card-header-flex">
+                                <div class="card-icon">⚙️</div>
+                                <div class="card-info">
+                                    <h4>Custom Session</h4>
+                                    <p>Specify your own question range.</p>
+                                </div>
+                            </div>
+                            <div class="custom-range-inputs">
+                                <div class="input-group">
+                                    <label for="custom-from">From</label>
+                                    <input type="number" id="custom-from" min="1" value="1">
+                                </div>
+                                <div class="input-group">
+                                    <label for="custom-to">To</label>
+                                    <input type="number" id="custom-to" min="1" value="10">
+                                </div>
+                                <button id="start-custom-btn" class="start-btn">Start</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-overview">
+                    <div class="stat-item">
+                        <span class="stat-value" id="total-questions">...</span>
+                        <span class="stat-label">Total Questions</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exam Screen -->
+        <section id="exam-screen" class="screen">
+            <div class="exam-header">
+                <div class="progress-container">
+                    <div class="progress-text">
+                        <span>Question <span id="current-q-num">1</span> of <span id="total-q-num">50</span></span>
+                        <span id="timer">00:00</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <div id="question-text" class="question-text"></div>
+                <div id="options-container" class="options-grid"></div>
+                <div id="feedback-container" class="feedback-container hidden"></div>
+            </div>
+
+            <div class="exam-footer">
+                <button id="prev-btn" class="secondary-btn" disabled>Previous</button>
+                <div class="footer-center">
+                    <button id="submit-exam-btn" class="danger-btn hidden">Submit Exam</button>
+                </div>
+                <button id="next-btn" class="primary-btn">Next</button>
+            </div>
+        </section>
+
+        <!-- Results Screen -->
+        <section id="results-screen" class="screen">
+            <div class="results-content">
+                <div class="score-card">
+                    <div class="score-circle">
+                        <div class="score-number" id="final-score">0%</div>
+                    </div>
+                    <h2 id="result-message">Perfect!</h2>
+                    <p id="score-detail">You got 45 out of 50 questions correct.</p>
+                </div>
+
+                <div class="results-actions">
+                    <button id="review-btn" class="primary-btn">Review Answers</button>
+                    <button id="restart-btn" class="secondary-btn">New Exam</button>
+                </div>
+
+                <div id="review-section" class="review-section hidden">
+                    <h3>Detailed Review</h3>
+                    <div id="review-list" class="review-list"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

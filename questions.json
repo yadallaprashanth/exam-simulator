@@ -1,0 +1,1106 @@
+[
+    {
+        "question": "You are constructing a data pipeline to process sensitive customer data stored in a Cloud Storage bucket. You need to ensure that this data remains accessible, even in the event of a single-zone outage. What should you do?",
+        "options": [
+            "Set up a Cloud CDN in front of the bucket.",
+            "Enable Object Versioning on the bucket.",
+            "Store the data in a multi-region bucket.",
+            "Store the data in Nearline storage."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "Your retail company collects customer data from various sources: Online transactions (MySQL), customer feedback (text files), and social media activity (real-time streaming). Which Google Cloud storage systems should you select for further analysis and ML model training?",
+        "options": [
+            "Online: Cloud Storage, Feedback: Cloud Storage, Social: Cloud Storage",
+            "Online: BigQuery, Feedback: Cloud Storage, Social: BigQuery",
+            "Online: Bigtable, Feedback: Cloud Storage, Social: Cloud SQL for MySQL",
+            "Online: Cloud SQL for MySQL, Feedback: BigQuery, Social: Cloud Storage"
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "Your company uses Looker as its primary business intelligence platform. You want to use LookML to visualize the profit margin for each product efficiently. What should you do?",
+        "options": [
+            "Create a derived table that pre-calculates profit margin.",
+            "Define a new measure using existing revenue and cost fields.",
+            "Create a new dimension categorizing products by margin.",
+            "Apply a filter to show only positive profit margin."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You are a data analyst working with sensitive customer data in BigQuery. You need to ensure only authorized personnel can query this data following least privilege. What should you do?",
+        "options": [
+            "Enable access control using IAM roles.",
+            "Encrypt the data using CMEK.",
+            "Update dataset privileges using SQL GRANT.",
+            "Export data to Cloud Storage and use signed URLs."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your organization stores highly personal data in BigQuery and must ensure sensitive data becomes unreadable when an employee leaves. What should you do?",
+        "options": [
+            "Use AEAD functions and delete keys when employees leave.",
+            "Use dynamic data masking and revoke viewer permissions.",
+            "Use CMEK and delete keys when employees leave.",
+            "Use column-level access controls and revoke permissions."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You used BigQuery ML to build a model six months ago. You want to compare current serving data with historical data to decide if retraining is needed. What should you do?",
+        "options": [
+            "Compare the two different models.",
+            "Evaluate the data skewness.",
+            "Evaluate data drift.",
+            "Compare the confusion matrix."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You are storing data in Cloud Storage for an ML project. Data is frequently accessed initially, less after 30 days, and rarely after 90 days. What should you do?",
+        "options": [
+            "Nearline → Coldline → Archive",
+            "Standard → Nearline → Coldline",
+            "Standard → DRA → Coldline",
+            "Nearline → Archive → Coldline"
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You work for a retail company collecting customer data (MySQL transactions, text feedback, real-time social media). You need to design a pipeline to load data into appropriate Google Cloud storage systems for analysis and ML. What should you do?",
+        "options": [
+            "Transactions → Bigtable, Feedback → Cloud Storage, Social → Cloud SQL",
+            "Transactions → BigQuery, Feedback → Cloud Storage, Social → BigQuery (via Pub/Sub & Dataflow)",
+            "All data → Cloud Storage",
+            "Transactions → Cloud SQL, Feedback → BigQuery, Social → Cloud Storage"
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "Your organization needs to implement near real-time analytics for thousands of events arriving each second in Pub/Sub. The incoming messages require transformations. You need to configure a pipeline that processes, transforms, and loads the data into BigQuery while minimizing development time. What should you do?",
+        "options": [
+            "Use a Google-provided Dataflow template to process the Pub/Sub messages, perform transformations, and write the results to BigQuery.",
+            "Create a Cloud Data Fusion instance and configure Pub/Sub as a source.",
+            "Load data from Pub/Sub into Cloud Storage and use Dataproc with PySpark.",
+            "Use Cloud Run functions to process Pub/Sub messages."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your organization needs to store historical customer order data. The data will only be accessed once a month and must be available within seconds when accessed. What should you do?",
+        "options": [
+            "Store the data in Cloud Storage using Nearline storage.",
+            "Store the data in Cloud Storage using Coldline storage.",
+            "Store the data in Cloud Storage using Standard storage.",
+            "Store the data in Cloud Storage using Archive storage."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You have a Dataflow pipeline processing website traffic logs stored in Cloud Storage and writing to BigQuery. The pipeline is failing intermittently. What should you do?",
+        "options": [
+            "Use Cloud Logging to identify error groups and Monitoring dashboards.",
+            "Use Cloud Logging charts and Metrics Explorer.",
+            "Use Cloud Logging to view errors and Cloud Monitoring to analyze metrics.",
+            "Use Dataflow UI and Cloud Profiler."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "Your analysts require near real-time access to streaming data, but dashboard queries are slow due to joins and aggregations. What should you do?",
+        "options": [
+            "Disable BigQuery result caching.",
+            "Modify schema to parameterized data types.",
+            "Create scheduled queries for intermediate results.",
+            "Create materialized views."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "You need to create a pipeline streaming event data from multiple regions into BigQuery with transformations using a visual interface. What should you do?",
+        "options": [
+            "Push to Pub/Sub and use Dataflow job builder.",
+            "Use Cloud Run for transformations.",
+            "Use BigQuery subscription in Pub/Sub.",
+            "Store in Cloud Storage and use scheduled BigQuery jobs."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your company collects CSV data in Cloud Storage every 10 minutes and needs transformation and loading into BigQuery with low overhead triggered automatically. What should you do?",
+        "options": [
+            "Use Cloud Composer and Dataproc.",
+            "Use scheduled Composer DAGs.",
+            "Use Dataflow with Pub/Sub OBJECT_FINALIZE trigger.",
+            "Use Cloud Data Fusion with Cloud Run trigger."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You work for a home insurance company and need to quickly create and re-run risk reports using a public storm dataset. What should you do?",
+        "options": [
+            "Export CSV and use Google Sheets.",
+            "Copy dataset into BigQuery and use Looker Studio.",
+            "Query and export to Sheets.",
+            "Use Colab with Matplotlib."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "Your company uses an on-premises NFS system and wants to migrate to Google Cloud with bandwidth control and reporting. What should you do?",
+        "options": [
+            "Use Transfer Appliance.",
+            "Use Cloud Storage FUSE.",
+            "Use Storage Transfer Service.",
+            "Use gcloud storage commands."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You are a Looker analyst and need to add a new field generating SQL without developer permissions. What should you do?",
+        "options": [
+            "Create a new LookML field.",
+            "Use Looker Studio calculated field.",
+            "Create a table calculation.",
+            "Create a custom field in Looker."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "Your ecommerce platform streams logs via Pub/Sub and needs aggregated dashboards while keeping raw data queryable. What should you do?",
+        "options": [
+            "Use Dataflow subscription, transform, and load into BigQuery.",
+            "Use Cloud Run pipeline.",
+            "Store in Cloud Storage and use Dataflow.",
+            "Use BigQuery subscription and materialized views."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You are a data analyst with a BigQuery dataset containing inconsistencies such as missing values, duplicates, and formatting issues. You need to efficiently and quickly clean the data. What should you do?",
+        "options": [
+            "Develop a Dataflow pipeline to clean and write back data.",
+            "Use Cloud Data Fusion for transformations.",
+            "Export to CSV, clean manually, and re-import.",
+            "Use BigQuery's built-in functions for data quality transformations."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "Your organization has multiple BigQuery datasets used by different departments. You want to create a fixed budget for query costs per department. What should you do?",
+        "options": [
+            "Create a custom quota for each analyst.",
+            "Create a single reservation and assign all analysts.",
+            "Assign analysts to projects and create one reservation.",
+            "Assign analysts to separate projects and create reservations per department."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "You manage a web application using Cloud SQL and want to improve read performance by offloading traffic from the primary instance with minimal effort and cost. What should you do?",
+        "options": [
+            "Use Cloud CDN.",
+            "Use Memorystore.",
+            "Upgrade Cloud SQL instance.",
+            "Create a read replica and enable automatic backups."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "Your organization needs to move 500 TB of data to Cloud Storage with limited bandwidth and only a few days available. What should you do?",
+        "options": [
+            "Use Transfer Appliances.",
+            "Use VPN + Storage Transfer Service.",
+            "Use VPN + gcloud storage.",
+            "Use Dedicated Interconnect + gcloud storage."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You use a partitioned BigQuery table and want to remove data older than one year efficiently and cost-effectively. What should you do?",
+        "options": [
+            "Mark old data as deleted using SQL.",
+            "Create a view filtering old data.",
+            "Require partition filters.",
+            "Set partition expiration to one year."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "Your company needs SQL-based transformation pipelines with Git integration for version control. What should you use?",
+        "options": [
+            "Cloud Data Fusion",
+            "Dataform",
+            "Dataflow",
+            "Cloud Composer"
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You manage a BigQuery table used for critical reports and want to prevent data loss if the table is deleted. What should you do?",
+        "options": [
+            "Use time travel only.",
+            "Schedule weekly snapshots and use time travel.",
+            "Clone the table.",
+            "Create a view."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "Your Pub/Sub pipeline is experiencing message acknowledgment delays during spikes. What should you do?",
+        "options": [
+            "Retry messages until acknowledged.",
+            "Implement flow control on subscribers.",
+            "Use dead-letter topic.",
+            "Seek to last acknowledged message."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You want to summarize millions of BigQuery text records using Gemini efficiently. What should you do?",
+        "options": [
+            "Use Python notebook with Gemini API.",
+            "Use BigQuery ML preprocessing + Gemini.",
+            "Use BigQuery remote model with Vertex AI Gemini.",
+            "Export to CSV and use Gemini API."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You are building a data pipeline for validating and cleaning streaming data before loading into BigQuery at scale. What should you do?",
+        "options": [
+            "Use Python scripts outside GCP.",
+            "Use Cloud Run functions.",
+            "Use Dataflow streaming pipeline with validation and transformation.",
+            "Use BigQuery SQL after loading raw data."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You need to restart Dataflow streaming pipelines and want least privilege IAM access. What should you do?",
+        "options": [
+            "Request the Dataflow Developer role.",
+            "Request the Dataflow Viewer role.",
+            "Request the Dataflow Worker role.",
+            "Request the Dataflow Admin role."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You need a serverless pipeline where data is streamed from Pub/Sub, transformed, and stored for SQL analysis in Looker. What services should you use?",
+        "options": [
+            "Dataproc Serverless + Bigtable",
+            "Cloud Composer + Cloud SQL",
+            "BigQuery + Analytics Hub",
+            "Dataflow + BigQuery"
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "You need to create a monthly report using only the most recent month of data and store results for Looker Studio. What should you do?",
+        "options": [
+            "Create a materialized view using SUM() and DATE_SUB().",
+            "Use a saved query and rerun monthly.",
+            "Create a table using PARTITIONDATE filter.",
+            "Create a table using DATE_DIFF()."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You have BigQuery data queried frequently for 6 months, then rarely for 3 years. You need cost-efficient storage with compliance. What should you do?",
+        "options": [
+            "Use long-term storage and delete after 3 years.",
+            "Partition by month, export to Coldline after 6 months, and apply lifecycle policy.",
+            "Use scheduled export and stored procedure deletion.",
+            "Store everything without partitioning."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You created a LookML dashboard and want regional managers to only see their region’s data. What should you do?",
+        "options": [
+            "Use user attributes and access filters.",
+            "Create separate Explores.",
+            "Create separate dashboards.",
+            "Create separate Looker instances."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You need to remove malicious SQL injections from incoming raw data before storing in BigQuery. Which methodology should you use?",
+        "options": [
+            "EL",
+            "ELT",
+            "ETL",
+            "ETLT"
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You have customer review data in Cloud Storage with inconsistencies. You need to clean and analyze it efficiently. What should you do?",
+        "options": [
+            "Use PythonOperator in Composer.",
+            "Load into BigQuery and use SQL for cleaning.",
+            "Use Storage Transfer + Cloud Run.",
+            "Use Cloud Run for cleaning."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You need to encrypt sensitive Cloud Storage data without managing encryption keys. What should you do?",
+        "options": [
+            "Use Google-managed encryption keys (GMEK).",
+            "Use CMEK.",
+            "Use CSEK.",
+            "Use combination of CSEK and CMEK."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You need to retain BigQuery data for 7 years in a cost-optimized way. What should you do?",
+        "options": [
+            "Partition table and set expiration.",
+            "Set table-level retention policy.",
+            "Set dataset-level retention policy.",
+            "Export to Cloud Storage with lifecycle."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You need to process JSON telemetry data from Pub/Sub, apply transformations, and write results to BigQuery using minimal code. What should you do?",
+        "options": [
+            "Use Pub/Sub to BigQuery subscription with scheduled queries.",
+            "Use Pub/Sub to Cloud Storage + Cloud Run.",
+            "Use Pub/Sub to BigQuery Dataflow template with a UDF.",
+            "Use Pub/Sub + Cloud Run service."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You need to automatically delete temporary files in Cloud Storage after 7 days. What should you do?",
+        "options": [
+            "Use Cloud Scheduler + Cloud Run.",
+            "Use lifecycle rules to delete objects older than 7 days.",
+            "Use Dataproc batch processing.",
+            "Use Cloud Run cron job."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You need to de-identify PII data before loading into BigQuery using a managed solution. What should you do?",
+        "options": [
+            "Use Cloud Run.",
+            "Use Cloud Data Fusion.",
+            "Use BigQuery + SQL.",
+            "Use Apache Beam."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You need to manage Cloud Storage data with immutability and reduce cost using lifecycle transitions. What should you do?",
+        "options": [
+            "Use lifecycle + object versioning.",
+            "Use CMEK encryption.",
+            "Use Cloud Run automation.",
+            "Use object holds and lifecycle policies."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "You need to build a purchase prediction model using BigQuery with minimal engineering effort. What should you do?",
+        "options": [
+            "Use BigQuery ML logistic regression.",
+            "Use Vertex AI Workbench.",
+            "Use Colab Enterprise.",
+            "Use AutoML Tables."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You need to design a pipeline with multiple stages, handle failures, and resume processing efficiently. What should you do?",
+        "options": [
+            "Use Dataproc Spark with manual handling.",
+            "Use Dataflow PTransforms.",
+            "Use Cloud Workflows.",
+            "Use Cloud Composer DAGs."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "You need to share a BigQuery dataset securely with reusable access control. What should you do?",
+        "options": [
+            "Use authorized views.",
+            "Use Analytics Hub private exchange.",
+            "Use IAM roles directly.",
+            "Export to Cloud Storage."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You need a simple and cost-effective storage strategy for video files with varying access patterns. What should you do?",
+        "options": [
+            "Use Autoclass-enabled bucket.",
+            "Use Cloud Scheduler for tiering.",
+            "Use lifecycle policies manually.",
+            "Use Archive storage."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You need to build a pipeline to process and load daily CSV files from Cloud Storage into BigQuery with minimal effort and scalable transformations. What should you do?",
+        "options": [
+            "Use Cloud Data Fusion batch pipeline with Cloud Storage source and BigQuery sink.",
+            "Load CSV directly and use scheduled queries.",
+            "Use Data Fusion with BigQuery as both source and sink.",
+            "Use Dataflow CSV-to-BigQuery template."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your company tracks daily sales per store and wants to calculate a 7-day moving average using SQL. Which query should you use?",
+        "options": [
+            "Partition by store_id and order by total_sales using RANGE.",
+            "Partition by date and order by store_id.",
+            "Partition by store_id and order by date with ROWS BETWEEN 6 PRECEDING AND CURRENT ROW.",
+            "Partition by total_sales and order by date."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You want to train a churn prediction model in BigQuery ML using customer_data table with churned as label. What query should you use?",
+        "options": [
+            "SELECT * FROM customer_data;",
+            "SELECT * EXCEPT(churned), churned AS label FROM customer_data;",
+            "SELECT * EXCEPT(churned) FROM customer_data;",
+            "SELECT churned AS label FROM customer_data;"
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You need to design a pipeline to process large volumes of raw server logs with complex transformations using Spark and minimize cost. What should you do?",
+        "options": [
+            "Use Dataform.",
+            "Use Dataflow custom template.",
+            "Use Dataproc cluster for Spark transformations.",
+            "Use Cloud Data Fusion."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You need a Cloud Storage strategy across two regions with automated high availability. What should you do?",
+        "options": [
+            "Use two single-region buckets + Storage Transfer.",
+            "Use multi-region bucket.",
+            "Use dual-region bucket.",
+            "Use two buckets + gcloud sync."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You need to build ELT pipelines in BigQuery with SQL, version control, and orchestration. What should you do?",
+        "options": [
+            "Use Cloud Composer.",
+            "Use Dataproc.",
+            "Use Dataform.",
+            "Use Cloud Data Fusion."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You need to forecast product demand using historical BigQuery sales data with seasonality. What should you do?",
+        "options": [
+            "Use BigQuery ML time series with ML.FORECAST.",
+            "Use Colab with Python model.",
+            "Use BigQuery linear regression.",
+            "Use BigQuery logistic regression."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You need to analyze a 25 TB BigQuery dataset efficiently using Colab Enterprise. What should you do?",
+        "options": [
+            "Export to Drive and load with Pandas.",
+            "Use BigQuery magic commands in Colab.",
+            "Use Dataproc cluster.",
+            "Download locally and use Pandas."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You have a weekly Storage Transfer Service job from Amazon S3 to Cloud Storage. As file counts grow, transfers are exceeding time limits. How should you reduce transfer time cost-effectively?",
+        "options": [
+            "Create parallel transfer jobs using include/exclude prefixes.",
+            "Use CLI with custom storage class.",
+            "Use Dataflow batch job.",
+            "Use agent-based transfer with multiple agents on Compute Engine."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your organization has five teams using Looker. Everyone can modify shared dashboards, but you want teams to only modify their own dashboards while still viewing others. What should you do?",
+        "options": [
+            "Create groups and give View access to subfolders.",
+            "Set shared folder to View and give users edit access to subfolders.",
+            "Set shared folder to View, create groups, create subfolders, and grant Manage/Edit access per group.",
+            "Move dashboards to personal folders."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You need a low-code solution to process 100GB of structured data daily with transformations and load into BigQuery. What should you do?",
+        "options": [
+            "Use Cloud Storage + Cloud Run.",
+            "Use Data Fusion to Cloud SQL.",
+            "Use Cloud Data Fusion to ingest, transform, and load into BigQuery.",
+            "Use Data Fusion + Looker Studio."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You need to grant a service account permissions to query, update tables, and list datasets in BigQuery following least privilege. What roles should you assign?",
+        "options": [
+            "roles/bigquery.jobUser and roles/bigquery.dataOwner",
+            "roles/bigquery.connectionUser and roles/bigquery.dataViewer",
+            "roles/bigquery.admin",
+            "roles/bigquery.studioUser and roles/bigquery.filteredDataViewer"
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You need to limit data access between multiple teams in an enterprise BI platform following Google best practices. What should you do first?",
+        "options": [
+            "Separate Looker Studio reports per team",
+            "Single report with multiple data sources",
+            "Separate dashboards per team",
+            "Use Looker instance and configure groups per team"
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "Your team needs a managed tool to build batch ETL pipelines using Python skills and load into BigQuery. What should you use?",
+        "options": [
+            "Dataform",
+            "Cloud Data Fusion",
+            "Cloud Composer",
+            "Dataflow templates"
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You need to design a pipeline for streaming data that will be cleaned and used for ML. What approach and services should you choose?",
+        "options": [
+            "ETL; Dataflow to BigQuery",
+            "ETL; Data Fusion to Cloud Storage",
+            "ELT; Cloud Storage to Bigtable",
+            "ELT; Cloud SQL to Analytics Hub"
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You have a small dataset in Cloud Storage requiring filtering and aggregation before loading to BigQuery. What is the most efficient approach?",
+        "options": [
+            "Use Dataproc with Spark",
+            "Use BigQuery SQL to load, transform, and store",
+            "Use Data Fusion ETL",
+            "Use Dataflow ETL"
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You want to predict the likelihood of a customer clicking an advertisement. Which BigQuery ML model should you use?",
+        "options": [
+            "Linear regression",
+            "Matrix factorization",
+            "Logistic regression",
+            "K-means clustering"
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You work for a gaming company that collects real-time player activity data. This data is streamed into Pub/Sub and needs to be processed and loaded into BigQuery for analysis. The processing involves filtering, enriching, and aggregating the data before loading it into partitioned BigQuery tables. You need to design a pipeline that ensures low latency and high throughput while following a Google-recommended approach. What should you do?",
+        "options": [
+            "Use Cloud Composer to orchestrate a workflow that reads the data from Pub/Sub, processes the data using a Python script, and writes it to BigQuery.",
+            "Use Dataflow to create a streaming pipeline that reads the data from Pub/Sub, processes the data, and writes it to BigQuery using the streaming API.",
+            "Use Dataproc to create an Apache Spark streaming job that reads the data from Pub/Sub, processes the data, and writes it to BigQuery.",
+            "Use Cloud Run functions to subscribe to the Pub/Sub topic, process the data, and write it to BigQuery using the streaming API."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You manage data at an ecommerce company. You have a Dataflow pipeline that processes order data from Pub/Sub, enriches the data with product information from Bigtable, and writes the processed data to BigQuery for analysis. The pipeline runs continuously and processes thousands of orders every minute. You need to monitor the pipeline's performance and be alerted if errors occur. What should you do?",
+        "options": [
+            "Use Cloud Logging to view the pipeline logs and check for errors. Set up alerts based on specific keywords in the logs.",
+            "Use the Dataflow job monitoring interface to visually inspect the pipeline graph, check for errors, and configure notifications when critical errors occur.",
+            "Use Cloud Monitoring to track key metrics. Create alerting policies in Cloud Monitoring to trigger notifications when metrics exceed thresholds or when errors occur.",
+            "Use BigQuery to analyze the processed data in Cloud Storage and identify anomalies or inconsistencies. Set up scheduled alerts based when anomalies or inconsistencies occur."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You need to transfer approximately 300 TB of data from your company's on-premises data center to Cloud Storage. You have 100 Mbps internet bandwidth, and the transfer needs to be completed as quickly as possible. What should you do?",
+        "options": [
+            "Use Cloud Client Libraries to transfer the data over the internet.",
+            "Compress the data, upload it to multiple cloud storage providers, and then transfer the data to Cloud Storage.",
+            "Request a Transfer Appliance, copy the data to the appliance, and ship it back to Google.",
+            "Use the gcloud storage command to transfer the data over the internet."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "Your retail company wants to analyze customer reviews to understand sentiment and identify areas for improvement. Your company has a large dataset of customer feedback text stored in BigQuery that includes diverse language patterns, emojis, and slang. You want to build a solution to classify customer sentiment from the feedback text. What should you do?",
+        "options": [
+            "Preprocess the text data in BigQuery using SQL functions. Export the processed data to AutoML Natural Language for model training and deployment.",
+            "Develop a custom sentiment analysis model using TensorFlow. Deploy it on a Compute Engine instance.",
+            "Use Dataproc to create a Spark cluster, perform text preprocessing using Spark NLP, and build a sentiment analysis model with Spark MLlib.",
+            "Export the raw data from BigQuery. Use AutoML Natural Language to train a custom sentiment analysis model."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your organization's website uses an on-premises MySQL as a backend database. You need to migrate the on-premises MySQL database to Google Cloud while maintaining MySQL features. You want to minimize administrative overhead and downtime. What should you do?",
+        "options": [
+            "Use a Google-provided Dataflow template to replicate the MySQL database in BigQuery.",
+            "Install MySQL on a Compute Engine virtual machine. Export the database files using the mysqldump command. Upload the files to Cloud Storage, and import them into the MySQL instance on Compute Engine.",
+            "Use Database Migration Service to transfer the data to Cloud SQL for MySQL, and configure the on-premises MySQL database as the source.",
+            "Export the database tables to CSV files, and upload the files to Cloud Storage. Convert the MySQL schema to a Spanner schema, create a JSON manifest file, and run a Google-provided Dataflow template to load the data into Spanner."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "Your team uses Google Sheets to track budget data that is updated daily. The team wants to compare budget data against actual cost data, which is stored in a BigQuery table. You need to create a solution that calculates the difference between each day's budget and actual costs. You want to ensure that your team has access to daily-updated results in Google Sheets. What should you do?",
+        "options": [
+            "Download the budget data as a CSV file and upload the CSV file to a Cloud Storage bucket. Create a new BigQuery table from Cloud Storage, and join the actual cost table with it. Open the joined BigQuery table by using Connected Sheets.",
+            "Create a BigQuery external table by using the Drive URI of the Google sheet, and join the actual cost table with it. Save the joined table, and open it by using Connected Sheets.",
+            "Download the budget data as a CSV file, and upload the CSV file to create a new BigQuery table. Join the actual cost table with the new BigQuery table, and save the results as a CSV file. Open the CSV file in Google Sheets.",
+            "Create a BigQuery external table by using the Drive URI of the Google sheet, and join the actual cost table with it. Save the joined table as a CSV file and open the file in Google Sheets."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "Your company wants to implement a data transformation (ETL) pipeline for their BigQuery data warehouse. You need to identify a managed transformation solution that allows users to develop with SQL and JavaScript, has version control, allows for modular code, and has data quality checks. What should you do?",
+        "options": [
+            "Use Dataform to define the transformations in SQLX.",
+            "Use Dataproc to create an Apache Spark cluster and implement the transformations by using PySpark SQL.",
+            "Create a Cloud Composer environment, and orchestrate the transformations by using the BigQueryInsertJob operator.",
+            "Create BigQuery scheduled queries to define the transformations in SQL."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your company stores historical data in Cloud Storage. You need to ensure that all data is saved in a bucket for at least three years. What should you do?",
+        "options": [
+            "Set temporary object holds.",
+            "Set a bucket retention policy.",
+            "Change the bucket storage class to Archive.",
+            "Enable Object Versioning."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You created a curated dataset of market trends in BigQuery that you want to share with multiple external partners. You want to control the rows and columns that each partner has access to. You want to follow Google-recommended practices. What should you do?",
+        "options": [
+            "Publish the dataset in Analytics Hub. Grant dataset-level access to each partner by using subscriptions.",
+            "Grant each partner read access to the BigQuery dataset by using IAM roles.",
+            "Create a separate Cloud Storage bucket for each partner. Export the dataset to each bucket and assign each partner to their respective bucket. Grant bucket-level access by using IAM roles.",
+            "Create a separate project for each partner and copy the dataset into each project. Publish each dataset in Analytics Hub. Grant dataset-level access to each partner by using subscriptions."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Following a recent company acquisition, you inherited an on-premises data infrastructure that needs to move to Google Cloud. The acquired system has 250 Apache Airflow directed acyclic graphs (DAGs) orchestrating data pipelines. You need to migrate the pipelines to a Google Cloud managed service with minimal effort. What should you do?",
+        "options": [
+            "Create a Google Kubernetes Engine (GKE) standard cluster and deploy Airflow as a workload. Migrate all DAGs to the new Airflow environment.",
+            "Create a Cloud Data Fusion instance. For each DAG, create a Cloud Data Fusion pipeline.",
+            "Create a new Cloud Composer environment and copy DAGs to the Cloud Composer dags/ folder.",
+            "Convert each DAG to a Cloud Workflow and automate the execution with Cloud Scheduler."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "Your company has an on-premises file server with 5 TB of data that needs to be migrated to Google Cloud. The network operations team has mandated that you can only use up to 250 Mbps of the total available bandwidth for the migration. You need to perform an online migration to Cloud Storage. What should you do?",
+        "options": [
+            "Use the gcloud storage cp command to copy all files from on-premises to Cloud Storage using the --daisy-chain option.",
+            "Use Storage Transfer Service to configure an agent-based transfer. Set the appropriate bandwidth limit for the agent pool.",
+            "Request a Transfer Appliance, copy the data to the appliance, and ship it back to Google Cloud.",
+            "Use the gcloud storage cp command to copy all files from on-premises to Cloud Storage using the --no-clobber option."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You work for a healthcare company. You have a daily ETL pipeline that extracts patient data from a legacy system, transforms it, and loads it into BigQuery for analysis. The pipeline currently runs manually using a shell script. You want to automate this process and add monitoring to ensure pipeline observability and troubleshooting insights. You want one centralized solution, using open-source tooling, without rewriting the ETL code. What should you do?",
+        "options": [
+            "Create a Cloud Run function that runs the pipeline daily. Monitor the function's execution using Cloud Monitoring.",
+            "Configure Cloud Dataflow to implement the ETL pipeline, and use Cloud Scheduler to trigger the Dataflow pipeline daily. Monitor the pipeline's execution using the Dataflow job monitoring interface and Cloud Monitoring.",
+            "Use Cloud Scheduler to trigger a Dataproc job to execute the pipeline daily. Monitor the job's progress using the Dataproc job web interface and Cloud Monitoring.",
+            "Create a directed acyclic graph (DAG) in Cloud Composer to orchestrate a pipeline trigger daily. Monitor the pipeline's execution using the Apache Airflow web interface and Cloud Monitoring."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "You have a Cloud SQL for PostgreSQL database that stores sensitive historical financial data. You need to ensure that the data is uncorrupted and recoverable in the event that the primary region is destroyed. The data is valuable, so you need to prioritize recovery point objective (RPO) over recovery time objective (RTO). You want to recommend a solution that minimizes latency for primary read and write operations. What should you do?",
+        "options": [
+            "Configure the Cloud SQL for PostgreSQL instance for multi-region backup locations.",
+            "Configure the Cloud SQL for PostgreSQL instance for regional availability (HA) with synchronous replication to a secondary instance in a different zone.",
+            "Configure the Cloud SQL for PostgreSQL instance for regional availability (HA) with asynchronous replication to a secondary instance in a different region.",
+            "Configure the Cloud SQL for PostgreSQL instance for regional availability (HA). Back up the Cloud SQL for PostgreSQL database hourly to a Cloud Storage bucket in a different region."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "You are working on a project that requires analyzing daily social media data. You have 100 GB of JSON formatted data stored in Cloud Storage that keeps growing. You need to transform and load this data into BigQuery for analysis. You want to follow the Google-recommended approach. What should you do?",
+        "options": [
+            "Use Cloud Data Fusion to transfer the data into BigQuery raw tables, and use SQL to transform it.",
+            "Use Dataflow to transform the data and write the transformed data to BigQuery.",
+            "Manually download the data from Cloud Storage. Use a Python script to transform and upload the data into BigQuery.",
+            "Use Cloud Run functions to transform and load the data into BigQuery."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You created a customer support application that sends several forms of data to Google Cloud. Your application is sending: 1. Audio files from phone interactions with support agents that will be accessed during trainings. 2. CSV files of users’ personally identifiable information (PII) that will be analyzed with SQL. 3. A large volume of small document files that will power other applications. You need to select the appropriate tool for each data type given the required use case, while following Google-recommended practices. Which should you choose?",
+        "options": [
+            "1. Cloud Storage 2. CloudSQL for PostgreSQL 3. Bigtable",
+            "1. Filestore 2. Cloud SQL for PostgreSQL 3. Datastore",
+            "1. Cloud Storage 2. BigQuery 3. Firestore",
+            "1. Filestore 2. Bigtable 3. BigQuery"
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You are migrating data from a legacy on-premises MySQL database to Google Cloud. The database contains various tables with different data types and sizes, including large tables with millions of rows and transactional data. You need to migrate this data while maintaining data integrity, and minimizing downtime and cost. What should you do?",
+        "options": [
+            "Set up a Cloud Composer environment to orchestrate a custom data pipeline. Use a Python script to extract data from the MySQL database and load it to MySQL on Compute Engine.",
+            "Export the MySQL database to CSV files, transfer the files to Cloud Storage by using Storage Transfer Service, and load the files into a Cloud SQL for MySQL instance.",
+            "Use Database Migration Service to replicate the MySQL database to a Cloud SQL for MySQL instance.",
+            "Use Cloud Data Fusion to migrate the MySQL database to MySQL on Compute Engine."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "You work for a global financial services company that trades stocks 24/7. You have a Cloud SQL for PostgreSQL user database. You need to identify a solution that ensures that the database is continuously operational, minimizes downtime, and will not lose any data in the event of a zonal outage. What should you do?",
+        "options": [
+            "Continuously back up the Cloud SQL instance to Cloud Storage. Create a Compute Engine instance with PostgreSQL in a different region. Restore the backup in the Compute Engine instance if a failure occurs.",
+            "Create a read replica in another region. Promote the replica to primary if a failure occurs.",
+            "Configure and create a high-availability Cloud SQL instance with the primary instance in zone A and a secondary instance in any zone other than zone A.",
+            "Create a read replica in the same region but in a different zone."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "Your organization has a BigQuery dataset that contains sensitive employee information such as salaries and performance reviews. The payroll specialist in the HR department needs to have continuous access to aggregated performance data, but they do not need continuous access to other sensitive data. You need to grant the payroll specialist access to the performance data without granting them access to the entire dataset using the simplest and most secure approach. What should you do?",
+        "options": [
+            "Use authorized views to share query results with the payroll specialist.",
+            "Create row-level and column-level permissions and policies on the table that contains performance data in the dataset. Provide the payroll specialist with the appropriate permission set.",
+            "Create a table with the aggregated performance data. Use table-level permissions to grant access to the payroll specialist.",
+            "Create a SQL query with the aggregated performance data. Export the results to an Avro file in a Cloud Storage bucket. Share the bucket with the payroll specialist."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your team uses the Google Ads platform to visualize metrics. You want to export the data to BigQuery to get more granular insights. You need to execute a one-time transfer of historical data and automatically update data daily. You want a solution that is low-code, serverless, and requires minimal maintenance. What should you do?",
+        "options": [
+            "Export the historical data to BigQuery by using BigQuery Data Transfer Service. Use Cloud Composer for daily automation.",
+            "Export the historical data to Cloud Storage by using Storage Transfer Service. Use Pub/Sub to trigger a Dataflow template that loads data for daily automation.",
+            "Export the historical data as a CSV file. Import the file into BigQuery for analysis. Use Cloud Composer for daily automation.",
+            "Export the historical data to BigQuery by using BigQuery Data Transfer Service. Use BigQuery Data Transfer Service for daily automation."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "Your organization uses scheduled queries to perform transformations on data stored in BigQuery. You discover that one of your scheduled queries has failed. You need to troubleshoot the issue as quickly as possible. What should you do?",
+        "options": [
+            "Navigate to the Logs Explorer page in Cloud Logging. Use filters to find the failed job, and analyze the error details.",
+            "Set up a log sink using the gcloud CLI to export BigQuery audit logs to BigQuery. Query those logs to identify the error associated with the failed job ID.",
+            "Request access from your admin to the BigQuery information_schema. Query the jobs view with the failed job ID, and analyze error details.",
+            "Navigate to the Scheduled queries page in the Google Cloud console. Select the failed job, and analyze the error details."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "Your organization has decided to migrate their existing enterprise data warehouse to BigQuery. The existing data pipeline tools already support connectors to BigQuery. You need to identify a data migration approach that optimizes migration speed. What should you do?",
+        "options": [
+            "Create a temporary file system to facilitate data transfer from the existing environment to Cloud Storage. Use Storage Transfer Service to migrate the data into BigQuery.",
+            "Use the Cloud Data Fusion web interface to build data pipelines. Create a directed acyclic graph (DAG) that facilitates pipeline orchestration.",
+            "Use the existing data pipeline tool's BigQuery connector to reconfigure the data mapping.",
+            "Use the BigQuery Data Transfer Service to recreate the data pipeline and migrate the data into BigQuery."
+        ],
+        "answer": [
+            2
+        ]
+    },
+    {
+        "question": "Your organization has several datasets in BigQuery. The datasets need to be shared with your external partners so that they can run SQL queries without needing to copy the data to their own projects. You have organized each partner's data in its own BigQuery dataset. Each partner should be able to access only their data. You want to share the data while following Google-recommended practices. What should you do?",
+        "options": [
+            "Use Analytics Hub to create a listing on a private data exchange for each partner dataset. Allow each partner to subscribe to their respective listings.",
+            "Create a Dataflow job that reads from each BigQuery dataset and pushes the data into a dedicated Pub/Sub topic for each partner. Grant each partner the pubsub.subscriber IAM role.",
+            "Export the BigQuery data to a Cloud Storage bucket. Grant the partners the storage.objectUser IAM role on the bucket.",
+            "Grant the partners the bigquery.user IAM role on the BigQuery project."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your team needs to analyze large datasets stored in BigQuery to identify trends in user behavior. The analysis will involve complex statistical calculations, Python packages, and visualizations. You need to recommend a managed collaborative environment to develop and share the analysis. What should you recommend?",
+        "options": [
+            "Create a Colab Enterprise notebook and connect the notebook to BigQuery. Share the notebook with your team. Analyze the data and generate visualizations in Colab Enterprise.",
+            "Create a statistical model by using BigQuery ML. Share the query with your team. Analyze the data and generate visualizations in Looker Studio.",
+            "Create a Looker Studio dashboard and connect the dashboard to BigQuery. Share the dashboard with your team. Analyze the data and generate visualizations in Looker Studio.",
+            "Connect Google Sheets to BigQuery by using Connected Sheets. Share the Google Sheet with your team. Analyze the data and generate visualizations in Google Sheets."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "You work for a financial services company that handles highly sensitive data. Due to regulatory requirements, your company is required to have complete and manual control of data encryption. Which type of keys should you recommend to use for data storage?",
+        "options": [
+            "Use customer-supplied encryption keys (CSEK).",
+            "Use a dedicated third-party key management system (KMS) chosen by the company.",
+            "Use Google-managed encryption keys (GMEK).",
+            "Use customer-managed encryption keys (CMEK)."
+        ],
+        "answer": [
+            0
+        ]
+    },
+    {
+        "question": "Your company’s customer support audio files are stored in a Cloud Storage bucket. You plan to analyze the audio files’ metadata and file content within BigQuery to create inference by using BigQuery ML. You need to create a corresponding table in BigQuery that represents the bucket containing the audio files. What should you do?",
+        "options": [
+            "Create an external table.",
+            "Create a temporary table.",
+            "Create a native table.",
+            "Create an object table."
+        ],
+        "answer": [
+            3
+        ]
+    },
+    {
+        "question": "You are a database administrator managing sales transaction data by region stored in a BigQuery table. You need to ensure that each sales representative can only see the transactions in their region. What should you do?",
+        "options": [
+            "Add a policy tag in BigQuery.",
+            "Create a row-level access policy.",
+            "Create a data masking rule.",
+            "Grant the appropriate IAM permissions on the dataset."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "Your organization has highly sensitive data that gets updated once a day and is stored across multiple datasets in BigQuery. You need to provide a new data analyst access to query specific data in BigQuery while preventing access to sensitive data. What should you do?",
+        "options": [
+            "Grant the data analyst the BigQuery Job User IAM role in the Google Cloud project.",
+            "Create a materialized view with the limited data in a new dataset. Grant the data analyst BigQuery Data Viewer IAM role in the dataset and the BigQuery Job User IAM role in the Google Cloud project.",
+            "Create a new Google Cloud project, and copy the limited data into a BigQuery table. Grant the data analyst the BigQuery Data Owner IAM role in the new Google Cloud project.",
+            "Grant the data analyst the BigQuery Data Viewer IAM role in the Google Cloud project."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "You have a Dataproc cluster that performs batch processing on data stored in Cloud Storage. You need to schedule a daily Spark job to generate a report that will be emailed to stakeholders. You need a fully-managed solution that is easy to implement and minimizes complexity. What should you do?",
+        "options": [
+            "Use Cloud Composer to orchestrate the Spark job and email the report.",
+            "Use Dataproc workflow templates to define and schedule the Spark job, and to email the report.",
+            "Use Cloud Run functions to trigger the Spark job and email the report.",
+            "Use Cloud Scheduler to trigger the Spark job, and use Cloud Run functions to email the report."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "Your company’s ecommerce website collects product reviews from customers. The reviews are loaded as CSV files daily to a Cloud Storage bucket. The reviews are in multiple languages and need to be translated to Spanish. You need to configure a pipeline that is serverless, efficient, and requires minimal maintenance. What should you do?",
+        "options": [
+            "Load the data into BigQuery using Dataproc. Use Apache Spark to translate the reviews by invoking the Cloud Translation API. Set BigQuery as the sink.",
+            "Use a Dataflow templates pipeline to translate the reviews using the Cloud Translation API. Set BigQuery as the sink.",
+            "Load the data into BigQuery using a Cloud Run function. Use the BigQuery ML create model statement to train a translation model. Use the model to translate the product reviews within BigQuery.",
+            "Load the data into BigQuery using a Cloud Run function. Create a BigQuery remote function that invokes the Cloud Translation API. Use a scheduled query to translate new reviews."
+        ],
+        "answer": [
+            1
+        ]
+    },
+    {
+        "question": "Your company uses Looker to visualize and analyze sales data. You need to create a dashboard that displays sales metrics, such as sales by region, product category, and time period. Each metric relies on its own set of attributes distributed across several tables. You need to provide users the ability to filter the data by specific sales representatives and view individual transactions. You want to follow the Google-recommended approach. What should you do?",
+        "options": [
+            "Create multiple Explores, each focusing on each sales metric. Link the Explores together in a dashboard using drill-down functionality.",
+            "Use BigQuery to create multiple materialized views, each focusing on a specific sales metric. Build the dashboard using these views.",
+            "Create a single Explore with all sales metrics. Build the dashboard using this Explore.",
+            "Use Looker’s custom visualization capabilities to create a single visualization that displays all the sales metrics with filtering and drill-down functionality."
+        ],
+        "answer": [
+            2
+        ]
+    }
+]
